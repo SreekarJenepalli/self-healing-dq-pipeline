@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Docker
+docker/volumes/
+
+# Great Expectations
+great_expectations/uncommitted/
+
+# Airflow
+airflow/logs/
+airflow/plugins/
+
+# Mac
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
